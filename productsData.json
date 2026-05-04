@@ -1,0 +1,116 @@
+[
+  {
+    "name": "RTX 4060",
+    "brand": "Nvidia",
+    "category": "GPU",
+    "price": 3299.90,
+    "stock": 12,
+    "available": true,
+    "description": "Placa de vídeo com arquitetura Ada Lovelace ideal para jogos em 1080p e 1440p.",
+    "specs": {
+      "memory": "8GB GDDR6",
+      "boostClock": "2460 MHz",
+      "powerConsumption": "115W"
+    }
+  },
+  {
+    "name": "Ryzen 5 5600",
+    "brand": "AMD",
+    "category": "CPU",
+    "price": 899.90,
+    "stock": 20,
+    "available": true,
+    "description": "Processador de 6 núcleos e 12 threads com excelente desempenho para jogos e produtividade.",
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "baseClock": "3.5 GHz",
+      "boostClock": "4.4 GHz"
+    }
+  },
+  {
+    "name": "Kingston Fury Beast 16GB",
+    "brand": "Kingston",
+    "category": "RAM",
+    "price": 349.90,
+    "stock": 35,
+    "available": true,
+    "description": "Memória DDR4 de alta performance para desktops.",
+    "specs": {
+      "capacity": "16GB",
+      "type": "DDR4",
+      "speed": "3200MHz"
+    }
+  },
+  {
+    "name": "Samsung 980 NVMe 1TB",
+    "brand": "Samsung",
+    "category": "SSD",
+    "price": 599.90,
+    "stock": 18,
+    "available": true,
+    "description": "SSD NVMe de alta velocidade para carregamentos rápidos e transferência de dados.",
+    "specs": {
+      "capacity": "1TB",
+      "interface": "NVMe PCIe 3.0",
+      "readSpeed": "3500MB/s",
+      "writeSpeed": "3000MB/s"
+    }
+  },
+  {
+    "name": "Corsair RM750x",
+    "brand": "Corsair",
+    "category": "Power Supply",
+    "price": 799.90,
+    "stock": 10,
+    "available": true,
+    "description": "Fonte de alimentação 750W com certificação 80 Plus Gold.",
+    "specs": {
+      "power": "750W",
+      "efficiency": "80+ Gold",
+      "modular": true
+    }
+  },
+  {
+    "name": "Logitech G Pro X",
+    "brand": "Logitech",
+    "category": "Headset",
+    "price": 699.90,
+    "stock": 14,
+    "available": true,
+    "description": "Headset gamer com tecnologia Blue Voice para comunicação clara.",
+    "specs": {
+      "connection": "3.5mm / USB",
+      "microphone": "Detachable",
+      "surround": "7.1"
+    }
+  },
+  {
+    "name": "HyperX Alloy Origins",
+    "brand": "HyperX",
+    "category": "Keyboard",
+    "price": 549.90,
+    "stock": 11,
+    "available": true,
+    "description": "Teclado mecânico gamer com switches HyperX Red e iluminação RGB.",
+    "specs": {
+      "switchType": "HyperX Red",
+      "connection": "USB",
+      "lighting": "RGB"
+    }
+  },
+  {
+    "name": "Logitech G502 Hero",
+    "brand": "Logitech",
+    "category": "Mouse",
+    "price": 299.90,
+    "stock": 25,
+    "available": true,
+    "description": "Mouse gamer de alta precisão com sensor HERO 25K.",
+    "specs": {
+      "dpi": "25600",
+      "buttons": 11,
+      "connection": "USB"
+    }
+  }
+]
